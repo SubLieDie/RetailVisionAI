@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.db
+data/events/*
+models/*.pt
+.DS_Store
