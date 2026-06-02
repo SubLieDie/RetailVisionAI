@@ -10,7 +10,7 @@ An end-to-end Computer Vision solution for retail stores designed to optimize bu
 ---
 ## 1. Demo GIF and Dashbord:
 
-![demo_gif.gif](data%2Fdemo_gif.gif)
+![demo_gif.gif](docs%2Fdemo_gif.gif)
 ![img_1.png](docs/img_1.png)
 ![img_2.png](docs/img_2.png)
 ---
